@@ -1,0 +1,1215 @@
+<DOCTYPE html>
+    <html>
+        <head>
+           <meta charset="utf-8" />
+           <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+           <meta name="description" content="Meet our members of NIPM Raigad Chapter. Professional managers dedicated to HR excellence.">
+           <meta name="keywords" content="Members, NIPM Raigad, Professional Managers">
+           <meta name="theme-color" content="#ed254e">
+           <title>Our Members - NIPM Raigad Chapter</title>
+           <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+           <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+           <link rel="stylesheet" href="../responsive.css">
+           <script defer src="../responsive.js"></script>
+  
+           <style>
+
+            * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: mintcream;
+}
+
+header {
+  background: mintcream;
+  border-bottom: 1px solid #011936;
+}
+
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.logo-section img {
+  height: 100px;
+}
+
+.contact-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.contact-section .email,
+.contact-section .social-icons {
+  font-size: 16px;
+  color: #000;
+}
+
+.contact-section a {
+  text-decoration: none;
+  color: #ed254e;
+}
+
+.social-icons a {
+  margin-left: 8px;
+  color: #ed254e;
+  font-size: 16px;
+}
+
+
+.navbar {
+  background: mintcream;
+  border-top: 1px solid #ed254e;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.navbar ul {
+  list-style: none;
+  display: inline-flex;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ed254e;
+}
+
+ul li ul.dropdown li{
+  display:block;
+  margin-bottom:10x;
+}
+
+ul li ul.dropdown {
+  width:250px;
+  position:absolute;
+  z-index:999;
+  display: none;
+  background: #011936;
+  text-align: left;
+}
+
+ul li ul.dropdown li a {
+  display:block;
+  padding:14px 20px;
+  line-height:1;
+  color:#fff;
+  font-size:15px
+}
+
+
+
+ul li:hover ul.dropdown {
+  display:block;
+}
+
+            .container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.08);
+}
+
+h2 {
+    text-align: center;
+    padding-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 1rem;
+}
+
+.custom-table thead {
+  background: #f6f6f6;
+}
+
+.custom-table th,
+.custom-table td {
+  border: 1px solid #ededed;
+  padding: 12px 16px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.custom-table th {
+  font-weight: 600;
+  color: #222;
+}
+
+.custom-table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.custom-table tbody tr:hover {
+  background: #f1f7ff;
+  transition: background 0.2s;
+}
+    .pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 28px 0 0 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  gap:4px;
+}
+
+.pagination-container a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pagination-container a.active {
+  background: #1976d2;
+  color: #fff;
+  border-color: #1976d2;
+  cursor: default;
+  pointer-events: none;
+  box-shadow: none;
+}
+
+.pagination-container button:disabled {
+  color: #aaa;
+  background: #f9f9f9;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.pagination-container button, .pagination-container a {
+  border: 1px solid #dedede;
+  background: #fff;
+  color: #1976d2;
+  margin: 0;
+  padding: 7px 18px;
+  font-size: 18px;
+  cursor: pointer;
+  outline: none;
+  transition: background 0.2s;
+  border-radius: 6px;
+  min-width:36px;
+  border-right: none;
+}
+
+.pagination-container button:first-child,
+.pagination-container a:first-child {
+  border-radius: 8px 0 0 8px;
+}
+.pagination-container button:last-child,
+.pagination-container a:last-child {
+  border-radius: 0 8px 8px 0;
+  border-right: 1px solid #dedede;
+}
+
+.pagination-container a.active {
+  background: #1976d2;
+  color: #fff;
+  border-color: #1976d2;
+  cursor: pointer;
+  pointer-events: none;
+}
+.pagination-container button:disabled {
+  color: #aaa;
+  background: #f9f9f9;
+  cursor: not-allowed;
+}
+
+------------------------------*/
+        .footer-container {
+            background-color: #f4fffd;
+            color: #fff;
+            padding: 40px 60px 20px 60px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-column {
+            flex: 1;
+            margin-right: 40px;
+        }
+
+        .footer-column:last-child {
+            margin-right: 0;
+        }
+
+        .footer-column h3 {
+            color: #ed254e;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background-color: #ed254e;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 8px;
+        }
+
+        .footer-column ul li a {
+            color: #000;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-column ul li::before {
+            content: '›';
+            color: #ed254e;
+            margin-right: 8px;
+        }
+
+        .contact-info {
+          color: #000;
+            flex: 1.2;
+        }
+
+        .contact-info h3 {
+            color: #ed254e;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .company-name {
+          color: #000;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .address {
+          color: #000;
+            font-size: 14px;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+
+        .email {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        
+.social-icon a {
+  margin-left: 8px;
+  color: #ed254e;
+  font-size: 16px;
+}
+
+
+        .footer-bottom {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #011936;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            color: #888;
+        }
+
+
+
+           </style>
+        </head>
+        <body>
+
+             <!--Header-->
+    <div class="top-bar">
+      <div class="logo-section">
+        <img src="../assets/logo.jpeg" alt="NIPM Logo">
+      </div>
+      <div class="contact-section">
+        <div class="email">
+          <strong>E-MAIL</strong><br>
+          <a href="mailto:nipmraigad@gmail.com">nipmraigad@gmail.com</a>
+        </div>
+        <div class="social-icons">
+          <strong>CONNECT US</strong><br>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="../Home/home.html">HOME</a></li>
+        <li><a href="../About/about.html">ABOUT NIPM</a></li>
+        <li><a href="../Leadership/leader.html">LEADERSHIP</a>
+            <ul class="dropdown">
+              <li><a href="../Leadership/leader.html">Executive Council</a></li>
+              <li><a href="#">NIPM Legendary Members</a></li>
+              <li><a href="../Leadership/members.html">Our Members</a></li>
+            </ul>
+        </li>
+        <li><a href="../Membership/overview.html">MEMBERSHIP</a>
+            <ul class="dropdown">
+              <li><a href="../Membership/overview.html">Overview</a></li>
+              <li><a href="../Membership/eligibility.html">Eligibility</a></li>
+              <li><a href="../Membership/benefits.html">Benefits</a></li>
+              <li><a href="">Subscription</a></li>
+              <li><a href="../Membership/apply.html">Apply Online</a></li>
+              <li><a href="../Membership/forms.html">Download Membership Forms</a></li>
+              <li><a href="../Membership/update.html">Updation Request Forms</a></li>
+            </ul>
+        </li>
+        <li><a href="../Events/events.html">EVENTS</a></li>
+        <li><a href="../Article/article.html">ARTICLES</a></li>
+        <li><a href="../Gallary/gallary.html">GALLERY</a></li>
+        <li><a href="../contact/contact.html">CONTACT US</a></li>
+      </ul>
+    </nav>
+            <div class="container">
+                <h2>List Of Members</h2>
+                <table class="custom-table" id="membersTable">
+                   <thead>
+        <tr>
+            <th>Sr.No.</th>
+            <th>NAME</th>
+            <th>Membership No.</th>
+            <th>Membership Type</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>ABHISHEK SUNIL ABHYANKAR</td>
+            <td>39361</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>ADITYA DWARKANATH MHATRE</td>
+            <td>39240</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>AJAY B GAJARE</td>
+            <td>17861</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>AMBADAS KRISHNA YADAV</td>
+            <td>34242</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>ANAND ATMAROM PAWAR</td>
+            <td>33113</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>ANMOL BANSODE</td>
+            <td>25975</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>ANSHUMAN MADHUKAR DURAGKAR</td>
+            <td>28238</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>ANUBANDH PATIL</td>
+            <td>40152</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>ANUPAMA KUMARI</td>
+            <td>33955</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>ARUN V KUMBHAR</td>
+            <td>27063</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>11</td>
+            <td>ASHISH M SHASTRI</td>
+            <td>34243</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>12</td>
+            <td>ASHOK RAMCHANDRA HINGANE</td>
+            <td>30106</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>13</td>
+            <td>ASLAM SAYED LOGADE</td>
+            <td>39985</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>14</td>
+            <td>AVINASH NIMBAJI SALUNKHE</td>
+            <td>33967</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>15</td>
+            <td>AVINASH VASUDEO SOMVANSHI</td>
+            <td>30585</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>16</td>
+            <td>B L PATIL</td>
+            <td>29103</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>17</td>
+            <td>BALENDRA PRASAD MISHRA</td>
+            <td>37491</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>18</td>
+            <td>BAPURAO H KALE</td>
+            <td>38821</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>19</td>
+            <td>BASAVARAJ HOUDE</td>
+            <td>11493</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>20</td>
+            <td>BHARATI JAYANT CHAVAN</td>
+            <td>37361</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>21</td>
+            <td>BHIKAJI NARAYAN KADAM</td>
+            <td>33507</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>22</td>
+            <td>BISWARUP GOSWAMI</td>
+            <td>12059</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>23</td>
+            <td>CHANDRAHAS TENNETI</td>
+            <td>31633</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>24</td>
+            <td>CHANDRAHAS VENKATRAO TORGAL</td>
+            <td>34323</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>25</td>
+            <td>D R KADAM</td>
+            <td>27869</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>26</td>
+            <td>DATTATRAYA MORESHWAR KATRE</td>
+            <td>33148</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>27</td>
+            <td>DEEPA SACHIN CHOUGULE</td>
+            <td>41680</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>28</td>
+            <td>DHARMENDRA RAJBHAR</td>
+            <td>34245</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>29</td>
+            <td>DILIP GANPATRAO MORE</td>
+            <td>33954</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>30</td>
+            <td>DILIP K PANASKAR</td>
+            <td>33957</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>31</td>
+            <td>GANESH GOVIND SANDAV</td>
+            <td>34029</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>32</td>
+            <td>GANGAN SHASHIKANT HARISHCHANDRA</td>
+            <td>34239</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>33</td>
+            <td>GITARAM MORE</td>
+            <td>37526</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>34</td>
+            <td>HARSHAL SUBHASH JADHAV</td>
+            <td>33968</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>35</td>
+            <td>ISHA CHICHKAR</td>
+            <td>32625</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>36</td>
+            <td>JAVED IQBAL</td>
+            <td>26546</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>37</td>
+            <td>JAYSHREE M KATKAR</td>
+            <td>27867</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>38</td>
+            <td>JITENDER MALIK</td>
+            <td>40033</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>39</td>
+            <td>JITIN SAXENA</td>
+            <td>39635</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>40</td>
+            <td>K S XAVIER</td>
+            <td>37515</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>41</td>
+            <td>K T RAUT</td>
+            <td>26796</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>42</td>
+            <td>KAMLESH YASHWANT DEVIKAR</td>
+            <td>34325</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>43</td>
+            <td>KAPIL RANGARI</td>
+            <td>37475</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>44</td>
+            <td>KIRAN MANIKRAO RADKAR</td>
+            <td>32731</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>45</td>
+            <td>KISHOR SAHADEO SHELKE</td>
+            <td>33960</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>46</td>
+            <td>LIGADE SACHIN ASHOK</td>
+            <td>31835</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>47</td>
+            <td>M H DHADPHALE</td>
+            <td>22449</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>48</td>
+            <td>MAHADEV ABHIMANYU CHAVAN</td>
+            <td>35921</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>49</td>
+            <td>MAHADEV RAJARAM PATIL</td>
+            <td>39986</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>50</td>
+            <td>MAHENDRA MADHUKAR SHAHANE</td>
+            <td>29239</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>51</td>
+            <td>MANOJ GAJANAN GAWAND</td>
+            <td>33171</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>52</td>
+            <td>MANOJ MADHUKAR GOLE</td>
+            <td>35244</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>53</td>
+            <td>MAY SINGH THAKUR</td>
+            <td>33956</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>54</td>
+            <td>MAYURI SHAILESH SHIRODKAR</td>
+            <td>39470</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>55</td>
+            <td>MILIND MARUTI SURYAVANSHI</td>
+            <td>27062</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>56</td>
+            <td>MUKUND S CHAVAN</td>
+            <td>27889</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>57</td>
+            <td>NEERAJ BHARTI</td>
+            <td>32732</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>58</td>
+            <td>NEHA SURESH GHADGE</td>
+            <td>33962</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>59</td>
+            <td>NIKHIL BIKASH KUJUR</td>
+            <td>39366</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>60</td>
+            <td>NIKHIL MOTIRAM BHAMARE</td>
+            <td>39491</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>61</td>
+            <td>NILESH VIJAY BHOLE</td>
+            <td>35051</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>62</td>
+            <td>NIRANJAN N PURANDARE</td>
+            <td>34237</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>63</td>
+            <td>NITIN PRAKASH GADKARI</td>
+            <td>34324</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>64</td>
+            <td>P P KULKARNI</td>
+            <td>5090</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>65</td>
+            <td>P S KARKAREY</td>
+            <td>27866</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>66</td>
+            <td>PAVAN SHARMA</td>
+            <td>23371</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>67</td>
+            <td>POPAT RAJARAM BHOSALE</td>
+            <td>40503</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>68</td>
+            <td>PRABHAT KUMAR RAI</td>
+            <td>23559</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>69</td>
+            <td>PRAKASH DASHARATH POTE</td>
+            <td>14748</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>70</td>
+            <td>PRAKASH KOLIN</td>
+            <td>25936</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>71</td>
+            <td>PRAKASH VASANT BANE</td>
+            <td>33965</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>72</td>
+            <td>PRASHANT M KHANDAVE</td>
+            <td>34322</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>73</td>
+            <td>PRASHANT SURESH TELANG</td>
+            <td>40274</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>74</td>
+            <td>PRASHANT VIJAY KALE</td>
+            <td>34028</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>75</td>
+            <td>PRATIBHA AVINASH SOMVANSHI</td>
+            <td>31647</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>76</td>
+            <td>PRAVIN BABURAO DESHMUKH</td>
+            <td>33966</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>77</td>
+            <td>PRITIJ MANOHAR HALE</td>
+            <td>34240</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>78</td>
+            <td>R D MALUSARE</td>
+            <td>27868</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>79</td>
+            <td>RAGHUNATH RAMA SAWANT</td>
+            <td>33760</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>80</td>
+            <td>RAJESH KUMAR AGRAWAL</td>
+            <td>31671</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>81</td>
+            <td>RAMAN KUMAR SAILY</td>
+            <td>13107</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>82</td>
+            <td>RAMESH PIRAPPA HOUDE</td>
+            <td>36992</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>83</td>
+            <td>RUKUVIJAY GOWDA</td>
+            <td>36780</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>84</td>
+            <td>S D PATIL</td>
+            <td>15695</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>85</td>
+            <td>S G CHAVAN</td>
+            <td>14852</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>86</td>
+            <td>S P ACHUTHANANDAN</td>
+            <td>33404</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>87</td>
+            <td>S R MADDODI</td>
+            <td>18875</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>88</td>
+            <td>SACHIN KANDALE</td>
+            <td>39488</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>89</td>
+            <td>SACHIN KRISHNA SHINDE</td>
+            <td>33959</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>90</td>
+            <td>SAMIR SHAIKH</td>
+            <td>33005</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>91</td>
+            <td>SANJAY LAXMAN JOSHI</td>
+            <td>33963</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>92</td>
+            <td>SANJAY V DESHPANDE</td>
+            <td>27888</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>93</td>
+            <td>SANKET MANDAWALE</td>
+            <td>37507</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>94</td>
+            <td>SATISH SHANTARAM ATKARI</td>
+            <td>40030</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>95</td>
+            <td>SATYA PRATAP DETHA</td>
+            <td>34349</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>96</td>
+            <td>SAURABH R MULEKAR</td>
+            <td>33964</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>97</td>
+            <td>SAURABH SHARMA</td>
+            <td>32963</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>98</td>
+            <td>SHACHI AMEY KASTURE</td>
+            <td>34241</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>99</td>
+            <td>SHARAD PUNDLIK JADHAV</td>
+            <td>40085</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>100</td>
+            <td>SHARMILA SURYAKANT GORDE</td>
+            <td>39458</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>SUBHASH DESHPANDE</td>
+            <td>32624</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>SUNIL VASANT KADAM</td>
+            <td>36774</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>103</td>
+            <td>SURAJ V JADHAV</td>
+            <td>34027</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>104</td>
+            <td>SURESH BALWANT PATIL</td>
+            <td>34046</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>105</td>
+            <td>SURESH BHANUDAS BORATE</td>
+            <td>34026</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>106</td>
+            <td>SURESH KADAM</td>
+            <td>37360</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>107</td>
+            <td>SWAMINI PENDSE</td>
+            <td>37677</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>108</td>
+            <td>SWAPNILA AMBEKAR</td>
+            <td>34244</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>109</td>
+            <td>SWATI PADESHI</td>
+            <td>37579</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>110</td>
+            <td>TANHAJI NAMDEV PATHARE</td>
+            <td>33969</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>111</td>
+            <td>TARUNADITYA SAHAY</td>
+            <td>19704</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>112</td>
+            <td>UDAY MADHUKAR PATIL</td>
+            <td>34247</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>113</td>
+            <td>V L GUME</td>
+            <td>18669</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>114</td>
+            <td>VASANT UMANATH PRABHU</td>
+            <td>32730</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>115</td>
+            <td>VIJAY GANQARAM SHINDE</td>
+            <td>39587</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>116</td>
+            <td>VIKAS MAROTRAO BHAGATKAR</td>
+            <td>34246</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>117</td>
+            <td>VILAS RAMCHANDRA GAWADE</td>
+            <td>39917</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>118</td>
+            <td>VINAY DATTATREY KIRLOSKAR</td>
+            <td>39557</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>119</td>
+            <td>VISHWAS BAPURAO SHINDE</td>
+            <td>32468</td>
+            <td>Life Member</td>
+        </tr>
+        <tr>
+            <td>120</td>
+            <td>VIVEK SHARAD CHITNIS</td>
+            <td>33961</td>
+            <td>Life Member</td>
+        </tr>
+    </tbody>
+
+    </table>
+    <div id="pagination" class="pagination-container">
+        
+     </div>
+     <script>
+     
+const rowsPerPage = 15; // Set as needed
+const table = document.getElementById("membersTable");
+const rows = table.querySelectorAll("tbody tr");
+const pageCount = Math.ceil(rows.length / rowsPerPage);
+const pagination = document.getElementById("pagination");
+let currentPage = 1;
+
+// Renders pagination controls
+function renderPagination() {
+  pagination.innerHTML = '';
+
+  // Previous arrow button
+  const prevBtn = document.createElement('button');
+  prevBtn.innerHTML = '&lt;'; // Left arrow
+  prevBtn.disabled = currentPage === 1;
+  prevBtn.onclick = () => changePage(currentPage - 1);
+  pagination.appendChild(prevBtn);
+
+  // Page numbers
+  for (let i = 1; i <= pageCount; i++) {
+    const pageLink = document.createElement('a');
+    pageLink.innerText = i;
+    pageLink.href = "#";
+    pageLink.className = i === currentPage ? 'active' : '';
+    pageLink.onclick = (e) => {
+      e.preventDefault();
+      changePage(i);
+    };
+    pagination.appendChild(pageLink);
+  }
+
+  // Next arrow button
+  const nextBtn = document.createElement('button');
+  nextBtn.innerHTML = '&gt;'; // Right arrow
+  nextBtn.disabled = currentPage === pageCount;
+  nextBtn.onclick = () => changePage(currentPage + 1);
+  pagination.appendChild(nextBtn);
+}
+
+// Shows only the rows for the current page
+function showPageRows() {
+  const start = (currentPage - 1) * rowsPerPage;
+  const end = start + rowsPerPage;
+  rows.forEach((row, idx) => {
+    row.style.display = idx >= start && idx < end ? "" : "none";
+  });
+}
+
+function changePage(page) {
+  currentPage = page;
+  showPageRows();
+  renderPagination();
+}
+
+// Initial call
+showPageRows();
+renderPagination();
+
+</script>
+
+
+</body>
+</html>
+          
+
+      

@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Application Form</title>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+
+   
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+header {
+  background: #fff;
+  border-bottom: 1px solid #ed254e;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.logo-section img {
+  height: 100px;
+}
+
+.contact-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.contact-section .email,
+.contact-section .social-icons {
+  font-size: 18px;
+  color: #011936;
+}
+
+.contact-section a {
+  text-decoration: none;
+  color: #ed254e;
+}
+
+.social-icons a {
+  margin-left: 8px;
+  color: #ed254e;
+  font-size: 16px;
+}
+
+.navbar {
+  background: mintcream;
+  border-top: 1px solid #ed254e;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.navbar ul {
+  list-style: none;
+  display: inline-flex;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ed254e;
+}
+
+
+/*-----------------------------------*\
+  #SUB-NAVBAR
+\*-----------------------------------*/
+
+ul li ul.dropdown li{
+  display:block;
+  margin-bottom:10x;
+}
+
+ul li ul.dropdown {
+  width:250px;
+  position:absolute;
+  z-index:999;
+  display: none;
+  background: #011936;
+  text-align: left;
+}
+
+ul li ul.dropdown li a {
+  display:block;
+  padding:14px 20px;
+  line-height:1;
+  color:#fff;
+  font-size:15px
+}
+
+
+
+ul li:hover ul.dropdown {
+  display:block;
+}
+
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(120deg, #e9edf9 0%, #f8faff 100%);
+      font-family: 'Montserrat', Arial, sans-serif;
+      color: #262626;
+      padding:  0;
+    }
+    .banner {
+      height: 54px;
+      background: linear-gradient(90deg, #ed254e 50%, #d8de84 100%);
+      clip-path: polygon(0% 0%, 94% 0, 100% 100%, 0% 100%);
+      margin-bottom: 0;
+      border-bottom: 2px solid #011936;
+    }
+    .main-container {
+      margin: 36px auto;
+      justify-items: center;
+    }
+    .form-main-container {
+      background: rgba(255,255,255,0.92);
+      box-shadow: 0 4px 32px rgba(60, 70, 130, 0.07);
+      border-radius: 18px;
+      padding: 38px 32px;
+      width: 100%;
+      padding-left: 50px;
+      max-width: 1080px;
+      border: 1px solid #e4e9f2;
+    }
+    .form-title {
+      font-size: 2.15rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      margin-bottom: 20px;
+      color: #232323;
+    }
+    form {
+      width: 100%;
+    }
+    .form-section {
+      margin-bottom: 34px;
+    }
+    .form-row {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 18px;
+    }
+    .form-group {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .form-group label {
+      font-weight: 600;
+      color: #262626;
+      margin-bottom: 6px;
+      font-size: 1rem;
+      letter-spacing: -0.2px;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      font-family: inherit;
+      font-size: 1rem;
+      padding: 12px 13px;
+      border: 1.5px solid #dadada;
+      border-radius: 8px;
+      background: #f8faff;
+      margin-bottom: 2px;
+      transition: border 0.2s;
+      outline: none;
+      box-sizing: border-box;
+      resize: none;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: #b8c7df;
+      background: #f1f4fa;
+    }
+    .form-group textarea {
+      min-height: 54px;
+      resize: vertical;
+    }
+    .section-divider {
+      border: none;
+      border-top: 1.5px dashed #e3e5eb;
+      margin: 30px 0 25px 0;
+    }
+    .section-label {
+      font-weight: 600;
+      font-size: 1.05rem;
+      margin-bottom: 5px;
+      letter-spacing: 0;
+    }
+    .section-sub {
+      color: #7a7c85;
+      font-size: 0.98rem;
+      font-weight: 400;
+      margin-left: 9px;
+    }
+    /* Responsive styles */
+    @media (max-width: 900px) {
+      .form-main-container {
+        padding: 24px 4vw;
+      }
+      .form-row {
+        flex-direction: column;
+        gap: 0;
+      }
+    }
+    @media (max-width: 600px) {
+      .form-title {
+        font-size: 1.25rem;
+      }
+      .form-main-container {
+        padding: 12px 2vw;
+      }
+      .form-section {
+        margin-bottom: 18px;
+      }
+    }
+    .submit-btn {
+      margin-top: 30px;
+      width: 250px;
+      padding: 1.1rem 0;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #757d3b 0%, #8ea14b 100%);
+      color: #fff;
+      font-weight: bold;
+      font-size: 1.17rem;
+      letter-spacing: 2px;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(126,154,89,0.13);
+      transition: background 0.25s, transform 0.1s;
+      display: block;
+    }
+    .submit-btn:hover {
+      background: linear-gradient(90deg, #8ea14b 0%, #757d3b 100%);
+      transform: translateY(-2px) scale(1.015);
+    }
+
+    ------------------------------*/
+        .footer-container {
+            background-color: #f4fffd;
+            color: #fff;
+            padding: 40px 60px 20px 60px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-column {
+            flex: 1;
+            margin-right: 40px;
+        }
+
+        .footer-column:last-child {
+            margin-right: 0;
+        }
+
+        .footer-column h3 {
+            color: #ed254e;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background-color: #ed254e;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 8px;
+        }
+
+        .footer-column ul li a {
+            color: #000;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .footer-column ul li::before {
+            content: '›';
+            color: #ed254e;
+            margin-right: 8px;
+        }
+
+        .contact-info {
+          color: #000;
+            flex: 1.2;
+        }
+
+        .contact-info h3 {
+            color: #ed254e;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .company-name {
+          color: #000;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .address {
+          color: #000;
+            font-size: 14px;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+
+        .email {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        
+.social-icon a {
+  margin-left: 8px;
+  color: #ed254e;
+  font-size: 16px;
+}
+
+
+        .footer-bottom {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #011936;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            color: #888;
+        }
+
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+      <div class="logo-section">
+        <img src="../assets/logo.jpeg" alt="NIPM Logo">
+      </div>
+      <div class="contact-section">
+        <div class="email">
+          <strong>E-MAIL</strong><br>
+          <a href="mailto:nipmraigad@gmail.com">nipmraigad@gmail.com</a>
+        </div>
+        <div class="social-icons">
+          <strong>CONNECT US</strong><br>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+<!--Navbar-->
+    <nav class="navbar">
+      <ul>
+        <li><a href="../Home/home.html">HOME</a></li>
+        <li><a href="../About/about.html">ABOUT NIPM</a></li>
+        <li><a href="../Leadership/leader.html">LEADERSHIP</a>
+            <ul class="dropdown">
+              <li><a href="../Leadership/leader.html">Executive Council</a></li>
+              <li><a href="#">NIPM Legendary Members</a></li>
+              <li><a href="../Leadership/members.html">Our Members</a></li>
+            </ul>
+        </li>
+        <li><a href="../Membership/overview.html">MEMBERSHIP</a>
+            <ul class="dropdown">
+              <li><a href="../Membership/overview.html">Overview</a></li>
+              <li><a href="../Membership/eligibility.html">Eligibility</a></li>
+              <li><a href="../Membership/benefits.html">Benefits</a></li>
+              <li><a href="">Subscription</a></li>
+              <li><a href="../Membership/apply.html">Apply Online</a></li>
+              <li><a href="../Membership/forms.html">Download Membership Forms</a></li>
+              <li><a href="../Membership/update.html">Updation Request Forms</a></li>
+            </ul>
+        </li>
+        <li><a href="../Events/events.html">EVENTS</a></li>
+        <li><a href="../Article/article.html">ARTICLES</a></li>
+        <li><a href="../Gallary/gallary.html">GALLERY</a></li>
+        <li><a href="../contact/contact.html">CONTACT US</a></li>
+      </ul>
+    </nav>
+    <div class="banner"></div>
+    <div class="main-container">
+  <div class="form-main-container">
+    <div class="form-title">Online Application Form</div>
+    <form>
+      <div class="form-section">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="membership-type">Type of Membership</label>
+            <select id="membership-type" required>
+              <option value="">Select</option>
+              <option value="life">Life</option>
+              <option value="associate">Associate</option>
+              <option value="fellow">Fellow & Honarary</option>
+              <option value="Institute">Institutional</option>
+              <!-- Add types as needed -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="address">Address *</label>
+            <textarea id="address" placeholder="Residential Address" required></textarea>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" placeholder="Enter Full Name" required>
+          </div>
+          <div class="form-group">
+            <label for="city">City *</label>
+            <input type="text" id="city" placeholder="Name of City" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" placeholder="Enter valid Email ID" required>
+          </div>
+          <div class="form-group">
+            <label for="pincode">Pincode *</label>
+            <input type="text" id="pincode" placeholder="Enter Pincode" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dob">Date of Birth *</label>
+            <input type="date" id="dob" required>
+          </div>
+          <div class="form-group">
+            <label for="contact">Contact Number *</label>
+            <input type="text" id="contact" placeholder="Phone/Mobile Number" required>
+          </div>
+        </div>
+      </div>
+      <hr class="section-divider">
+      <div class="form-section">
+        <div class="section-label">
+          I) ACADEMIC QUALIFICATIONS
+          <span class="section-sub">General Education (copy of certificate required)</span>
+        </div>
+        <div style="margin-bottom:10px;">Starting from graduation only :</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Degree obtained</label>
+            <input type="text" placeholder="Enter Subject">
+          </div>
+          <div class="form-group">
+            <label>University</label>
+            <input type="text" placeholder="University Name">
+          </div>
+          <div class="form-group">
+            <label>Year of obtaining the degree</label>
+            <input type="text" placeholder="Enter Year">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Degree obtained</label>
+            <input type="text" placeholder="Enter Subject">
+          </div>
+          <div class="form-group">
+            <label>University</label>
+            <input type="text" placeholder="University Name">
+          </div>
+          <div class="form-group">
+            <label>Year of obtaining the degree</label>
+            <input type="text" placeholder="Enter Year">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Degree obtained</label>
+            <input type="text" placeholder="Enter Subject">
+          </div>
+          <div class="form-group">
+            <label>University</label>
+            <input type="text" placeholder="University Name">
+          </div>
+          <div class="form-group">
+            <label>Year of obtaining the degree</label>
+            <input type="text" placeholder="Enter Year">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group" style="flex:2">
+            <label>If not a graduate, the last examination passed may be indicated here</label>
+            <input type="text" placeholder="Enter Details Here">
+          </div>
+        </div>
+      </div>
+      <hr class="section-divider">
+      <div class="form-section">
+        <div class="section-label">
+          II) ACADEMIC QUALIFICATIONS
+          <span class="section-sub">Professional Education (copy of certificate required)</span>
+        </div>
+        <div style="font-size:.98rem; color:#595c5e; margin-bottom: 9px;">
+          *In Personnel Management, Industrial Relation, Labour Welfare and/or other allied subjects only :
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Degree/Diploma</label>
+            <input type="text" placeholder="Enter Qualification">
+          </div>
+          <div class="form-group">
+            <label>Institution</label>
+            <input type="text" placeholder="University/Institution Name">
+          </div>
+          <div class="form-group">
+            <label>Year of Passing</label>
+            <input type="text" placeholder="Enter Year">
+          </div>
+          <div class="form-group">
+            <label>Subjects</label>
+            <input type="text" placeholder="Principal Subjects">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Degree/Diploma</label>
+            <input type="text" placeholder="Enter Qualification">
+          </div>
+          <div class="form-group">
+            <label>Institution</label>
+            <input type="text" placeholder="University/Institution Name">
+          </div>
+          <div class="form-group">
+            <label>Year of Passing</label>
+            <input type="text" placeholder="Enter Year">
+          </div>
+          <div class="form-group">
+            <label>Subjects</label>
+            <input type="text" placeholder="Principal Subjects">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Degree/Diploma</label>
+            <input type="text" placeholder="Enter Qualification">
+          </div>
+          <div class="form-group">
+            <label>Institution</label>
+            <input type="text" placeholder="University/Institution Name">
+          </div>
+          <div class="form-group">
+            <label>Year of Passing</label>
+            <input type="text" placeholder="Enter Year">
+          </div>
+          <div class="form-group">
+            <label>Subjects</label>
+            <input type="text" placeholder="Principal Subjects">
+          </div>
+        </div>
+      </div>
+      <button class="submit-btn" type="submit">SUBMIT APPLICATION</button>
+    </form>
+  </div>
+  </div>
+   <div class="footer-container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>QUICK LINKS</h3>
+                <ul>
+                    <li><a href="../Home/home.html">Home</a></li>
+                    <li><a href="../About/about.html">About NIPM</a></li>
+                    <li><a href="../Events/events.html"> Events</a></li>
+                    <li><a href="../Article/article.html">Articles</a></li>
+                    <li><a href="../Gallary/gallary.html">Gallery</a></li>
+                    <li><a href="../contact/contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>LEADERSHIP</h3>
+                <ul>
+                    <li><a href="../Leadership/leader.html">Executive Council</a></li>
+                    <li><a href="#">NILM-Legendary Members</a></li>
+                    <li><a href="../Leadership/members.html">Our Members</a></li>
+                    <li><a href="#">Student Chapter</a></li>
+                    <li><a href="#">Our Patrons & Fellows</a></li>
+                    <li><a href="#">NIPM Past Chairman,Secretaries & Treasurer</a></li>
+                    <li><a href="#">NILM Past Chairman,Secretaries & Treasurer</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>MEMBERSHIP</h3>
+                <ul>
+                    <li><a href="../Membership/overview.html">Overview</a></li>
+                    <li><a href="../Membership/eligibility.html">Eligibility</a></li>
+                    <li><a href="../Membership/benefits.html">Benefits</a></li>
+                    <li><a href="#">Subscription</a></li>
+                    <li><a href="../Membership/apply.html">Apply Online</a></li>
+                    <li><a href="../Membership/forms.html">Download Membership Forms</a></li>
+                    <li><a href="../Membership/update.html">Updation Request Form</a></li>
+                </ul>
+            </div>
+
+            <div class="contact-info">
+                <h3>CONTACT INFO</h3>
+                <div class="company-name">NIPM Raigad Chapter</div>
+                <div class="address">
+                    D1/E1, Prathamesh Co-op. Hsg. Society Ltd.,<br>
+                    Off Veer Savarkar Marg, Prabhadevi,<br>
+                    Mumbai - 400 025, Maharashtra, India.
+                </div>
+                <div class="email">Email : nipmraigad@gmail.com</div>
+                <div class="social-icon">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div>© 2025-26 NIPM - Raigad Chapter. All Rights Reserved</div>
+            <div>Site Designed by KGCE STUDENTS</div>
+        </div>
+    </div>
+
+</body>
+</html>
+</body>
+</html>
