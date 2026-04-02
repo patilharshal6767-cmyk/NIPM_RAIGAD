@@ -109,6 +109,8 @@
     display: none !important; /* Hide inherently */
     background: #011936 !important;
     transition: none !important;
+    max-height: none !important;
+    overflow: visible !important;
   }
 
   ul li ul.dropdown li {
